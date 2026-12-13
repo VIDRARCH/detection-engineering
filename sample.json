@@ -1,0 +1,27 @@
+[
+  {
+    "account": "lab-a",
+    "epoch": 10,
+    "result": "failure"
+  },
+  {
+    "account": "lab-a",
+    "epoch": 20,
+    "result": "failure"
+  },
+  {
+    "account": "lab-a",
+    "epoch": 299,
+    "result": "failure"
+  },
+  {
+    "account": "lab-a",
+    "epoch": 300,
+    "result": "failure"
+  },
+  {
+    "account": "lab-b",
+    "epoch": 4,
+    "result": "success"
+  }
+]

@@ -1,0 +1,5 @@
+index=lab sourcetype=lab_signins
+| where result=="failure"
+| eval bucket=floor(epoch/300)*300
+| stats count AS failures BY account bucket
+| where failures>=3

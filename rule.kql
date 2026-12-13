@@ -1,0 +1,4 @@
+LabSignins
+| where result == "failure"
+| summarize failures=count() by account, bucket=bin(tolong(epoch), 300)
+| where failures >= 3
